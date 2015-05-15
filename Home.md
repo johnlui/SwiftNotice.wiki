@@ -19,6 +19,8 @@ self.clearAllNotice() // clear
 ## do not auto-clear
 
 ```swift
+self.noticeTop("转发成功！", autoClear: false)
+
 self.successNotice("Success!", autoClear: false)
 self.errorNotice("Error!", autoClear: false)
 self.infoNotice("Info", autoClear: false)
