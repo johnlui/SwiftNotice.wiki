@@ -5,6 +5,8 @@
 ```swift
 self.pleaseWait()
 
+self.noticeTop("转发成功！")
+
 self.successNotice("Success!")
 self.errorNotice("Error!")
 self.infoNotice("Info")
@@ -34,7 +36,8 @@ self.notice("Info", type: NoticeType.info, autoClear: true)
 
 ```swift
 SwiftNotice.wait()
-SwiftNotice.showText(text)
-SwiftNotice.showNoticeWithText(NoticeType.success, text: text, autoClear: true)
+SwiftNotice.noticeOnSatusBar("noticeOnSatusBar", autoClear: false)
+SwiftNotice.showText("showText")
+SwiftNotice.showNoticeWithText(NoticeType.success, text:"showNoticeWithText", autoClear: true)
 SwiftNotice.clear()
 ```
