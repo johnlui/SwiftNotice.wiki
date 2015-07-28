@@ -5,25 +5,25 @@
 ```swift
 self.pleaseWait()
 
-self.noticeTop("转发成功！")
+self.noticeTop("OK!")
 
-self.successNotice("Success!")
-self.errorNotice("Error!")
-self.infoNotice("Info")
+self.noticeSuccess("Success!")
+self.noticeError("Error!")
+self.noticeInfo("Info")
 
 self.noticeOnlyText("Only Text")
 
 self.clearAllNotice() // clear
 ```
 
-## do not auto-clear
+## make it auto-clear
 
 ```swift
-self.noticeTop("转发成功！", autoClear: false)
+self.noticeTop("OK!", autoClear: true)
 
-self.successNotice("Success!", autoClear: false)
-self.errorNotice("Error!", autoClear: false)
-self.infoNotice("Info", autoClear: false)
+self.noticeSuccess("Success!", autoClear: true)
+self.noticeError("Error!", autoClear: true)
+self.noticeInfo("Info", autoClear: true)
 ```
 
 ## old api with full power
@@ -38,8 +38,8 @@ self.notice("Info", type: NoticeType.info, autoClear: true)
 
 ```swift
 SwiftNotice.wait()
-SwiftNotice.noticeOnSatusBar("noticeOnSatusBar", autoClear: false)
+SwiftNotice.noticeOnSatusBar("noticeOnSatusBar", autoClear: true, autoClearTime: 1)
 SwiftNotice.showText("showText")
-SwiftNotice.showNoticeWithText(NoticeType.success, text:"showNoticeWithText", autoClear: true)
+SwiftNotice.showNoticeWithText(NoticeType.success, text:"showNoticeWithText", autoClear: true, autoClearTime: 3)
 SwiftNotice.clear()
 ```
