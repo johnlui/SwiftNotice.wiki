@@ -26,6 +26,15 @@ self.noticeError("Error!", autoClear: true)
 self.noticeInfo("Info", autoClear: true)
 ```
 
+## auto-clear and set auto-clear-time
+
+```swift
+self.noticeTop("OK!", autoClear: true, autoClearTime: 1)
+
+self.noticeSuccess("Success!", autoClear: true, autoClearTime: 10)
+self.noticeError("Error!", autoClear: true, autoClearTime: 10)
+self.noticeInfo("Info", autoClear: true, autoClearTime: 10)
+```
 ## old api with full power
 
 ```swift
