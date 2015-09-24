@@ -16,6 +16,16 @@ self.noticeOnlyText("Only Text")
 self.clearAllNotice() // clear
 ```
 
+## use custom images in self.pleaseWait()
+
+```swift
+var imagesArray = Array<UIImage>()
+for i in 1...7 {
+    imagesArray.append(UIImage(named: "loading\(i)")!)
+}
+self.pleaseWaitWithImages(imagesArray, timeInterval: 50)
+```
+
 ## make it auto-clear
 
 ```swift
