@@ -1,9 +1,5 @@
 #Documentation
 
-## screen orientation switching problem
-
-The simulator and the physical device are totally different on screen orientation changing. SwiftNotice can't play well in a simulator but plays very well on device. Just try it!
-
 ## how to use
 
 ```swift
